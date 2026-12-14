@@ -434,7 +434,7 @@ function Contracapa({ periodo }: { periodo: Periodo | null }) {
             ? `Você marcou preferência por ${escolhido.rotulo.toLowerCase()} (${escolhido.detalhe}). Mande a mensagem e a gente encontra um horário.`
             : 'Mande uma mensagem, diga se prefere manhã, tarde ou sábado, e a gente encontra um horário.'}
         </p>
-        <a className="botao-zap botao-zap--claro" href={linkWhatsApp(periodo ?? undefined)} target="_blank" rel="noreferrer">
+        <a className="botao-zap" href={linkWhatsApp(periodo ?? undefined)} target="_blank" rel="noreferrer">
           <WhatsIcon />
           <span>Agendar pelo WhatsApp</span>
         </a>

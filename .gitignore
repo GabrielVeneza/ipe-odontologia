@@ -4,3 +4,6 @@ dist
 .impeccable/questions
 .impeccable/review
 .impeccable/mocks
+
+.vercel
+.env*

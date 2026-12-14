@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T01:37:03.696Z",
+  "title": "Design System: Ipê Odontologia",
+  "extensions": {
+    "colorMeta": {
+      "capa": {
+        "role": "primary",
+        "displayName": "Caderneta Cover Blue",
+        "canonical": "oklch(48.5% 0.133 254.6)",
+        "tonalRamp": [
+          "#000829",
+          "#002552",
+          "#12457e",
+          "#2b67ad",
+          "#538bd1",
+          "#80b1ef",
+          "#aad4ff",
+          "#cdf2ff"
+        ]
+      },
+      "capa-escura": {
+        "role": "primary",
+        "displayName": "Cover Blue, Inner Page",
+        "canonical": "oklch(40.9% 0.112 254.8)",
+        "tonalRamp": [
+          "#000924",
+          "#06264b",
+          "#1e4675",
+          "#3867a2",
+          "#5d8cc6",
+          "#88b1e5",
+          "#b1d4ff",
+          "#d3f1ff"
+        ]
+      },
+      "capa-funda": {
+        "role": "primary",
+        "displayName": "Cover Blue, Spine",
+        "canonical": "oklch(34.4% 0.097 256.7)",
+        "tonalRamp": [
+          "#000a21",
+          "#0e2647",
+          "#27456f",
+          "#42679b",
+          "#668bbe",
+          "#8fb0de",
+          "#b7d3fb",
+          "#d8f1ff"
+        ]
+      },
+      "ipe": {
+        "role": "secondary",
+        "displayName": "Ipê Yellow",
+        "canonical": "oklch(83.4% 0.158 89.0)",
+        "tonalRamp": [
+          "#1a0500",
+          "#3c2000",
+          "#613e00",
+          "#895e00",
+          "#ac8300",
+          "#cda946",
+          "#edce7f",
+          "#ffeca9"
+        ]
+      },
+      "ipe-claro": {
+        "role": "secondary",
+        "displayName": "Ipê Yellow, Lit",
+        "canonical": "oklch(88.2% 0.154 90.3)",
+        "tonalRamp": [
+          "#190600",
+          "#3a2100",
+          "#5f3f00",
+          "#865f00",
+          "#aa8400",
+          "#cbaa4b",
+          "#eacf81",
+          "#ffedac"
+        ]
+      },
+      "ipe-core": {
+        "role": "secondary",
+        "displayName": "Ipê Core",
+        "canonical": "oklch(62.9% 0.129 72.2)",
+        "tonalRamp": [
+          "#1c0300",
+          "#401c00",
+          "#673900",
+          "#905800",
+          "#b47c2a",
+          "#d5a463",
+          "#f4c993",
+          "#ffe8ba"
+        ]
+      },
+      "verde": {
+        "role": "tertiary",
+        "displayName": "Record Green",
+        "canonical": "oklch(56.7% 0.113 157.0)",
+        "tonalRamp": [
+          "#001202",
+          "#003116",
+          "#005330",
+          "#1f784c",
+          "#4e9c70",
+          "#7ebf98",
+          "#a9e0be",
+          "#cdfcde"
+        ]
+      },
+      "verde-escuro": {
+        "role": "tertiary",
+        "displayName": "Record Green, Deep",
+        "canonical": "oklch(47.1% 0.097 156.6)",
+        "tonalRamp": [
+          "#001103",
+          "#003018",
+          "#165233",
+          "#317650",
+          "#599973",
+          "#86bd9b",
+          "#afdec0",
+          "#d2fae0"
+        ]
+      },
+      "rosa-tinta": {
+        "role": "tertiary",
+        "displayName": "Children's Ink",
+        "canonical": "oklch(51.1% 0.153 1.6)",
+        "tonalRamp": [
+          "#230009",
+          "#4b0223",
+          "#771e40",
+          "#a53960",
+          "#cb6183",
+          "#ec8da9",
+          "#ffb5cc",
+          "#ffd7ea"
+        ]
+      },
+      "rosa-papel": {
+        "role": "tertiary",
+        "displayName": "Children's Paper",
+        "canonical": "oklch(95.0% 0.021 355.2)",
+        "tonalRamp": [
+          "#0f090b",
+          "#2d2427",
+          "#4d4145",
+          "#706266",
+          "#93858a",
+          "#b7aaae",
+          "#d9cdd1",
+          "#f5ebef"
+        ]
+      },
+      "rosa": {
+        "role": "tertiary",
+        "displayName": "Focus Pink",
+        "canonical": "oklch(67.5% 0.151 2.2)",
+        "tonalRamp": [
+          "#230008",
+          "#4b0322",
+          "#771e3f",
+          "#a53a5f",
+          "#cb6182",
+          "#ec8da8",
+          "#ffb6cc",
+          "#ffd7ea"
+        ]
+      },
+      "papel": {
+        "role": "neutral",
+        "displayName": "Booklet Paper",
+        "canonical": "oklch(97.2% 0.007 132.4)",
+        "tonalRamp": [
+          "#0a0c0a",
+          "#252724",
+          "#444642",
+          "#646763",
+          "#888a86",
+          "#acafab",
+          "#d0d2ce",
+          "#edefec"
+        ]
+      },
+      "papel-2": {
+        "role": "neutral",
+        "displayName": "Booklet Paper, Shade",
+        "canonical": "oklch(94.8% 0.011 149.9)",
+        "tonalRamp": [
+          "#090c0a",
+          "#242724",
+          "#424642",
+          "#626863",
+          "#858b86",
+          "#aaafab",
+          "#ced2ce",
+          "#ecf0ec"
+        ]
+      },
+      "branco": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#444444",
+          "#646464",
+          "#878787",
+          "#acacac",
+          "#d1d1d1",
+          "#f1f1f1"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Navy Ink",
+        "canonical": "oklch(25.7% 0.053 260.8)",
+        "tonalRamp": [
+          "#050b18",
+          "#1c2739",
+          "#38455d",
+          "#556784",
+          "#798aa7",
+          "#9fafc9",
+          "#c4d2e9",
+          "#e3efff"
+        ]
+      },
+      "tinta-2": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "oklch(41.5% 0.048 261.2)",
+        "tonalRamp": [
+          "#050b16",
+          "#1d2737",
+          "#39455a",
+          "#576781",
+          "#7b8aa4",
+          "#a1afc6",
+          "#c6d2e6",
+          "#e5efff"
+        ]
+      },
+      "caneta": {
+        "role": "neutral",
+        "displayName": "Ballpoint Blue",
+        "canonical": "oklch(39.3% 0.139 263.2)",
+        "tonalRamp": [
+          "#00062b",
+          "#0b2255",
+          "#234182",
+          "#3c62b2",
+          "#6087d6",
+          "#8aadf3",
+          "#b2d1ff",
+          "#d3efff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The clinic name on the cover only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Booklet page titles and the back-cover call."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Row names, dentist and plan names, FAQ questions, the slot legend."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running copy, intros, answers, notes; tabular numerals."
+      },
+      "label": {
+        "displayName": "Printed Label",
+        "purpose": "Uppercase tracked field labels, column heads, the cover series line."
+      },
+      "handwriting": {
+        "displayName": "Ballpoint Handwriting",
+        "purpose": "Values entered into fields, signatures, the chosen preference, the note to children."
+      }
+    },
+    "shadows": [
+      {
+        "name": "action-lift",
+        "value": "0 6px 18px -6px rgb(6 20 48 / 0.55)",
+        "purpose": "Main WhatsApp pill at rest; the only lifted element."
+      },
+      {
+        "name": "action-lift-hover",
+        "value": "0 10px 24px -8px rgb(6 20 48 / 0.6)",
+        "purpose": "Main WhatsApp pill on hover, with translateY(-2px)."
+      },
+      {
+        "name": "selected-ring",
+        "value": "inset 0 0 0 1px var(--capa)",
+        "purpose": "Doubles the border of a chosen option card."
+      },
+      {
+        "name": "paper-halo",
+        "value": "0 0 0 4px var(--rosa-papel)",
+        "purpose": "Separates growth-curve points from the line."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Shared ease-out for lifts, reveals, stamp thud and disclosure rotation."
+      },
+      {
+        "name": "lift",
+        "value": "transform 0.25s, box-shadow 0.25s, background-color 0.2s",
+        "purpose": "WhatsApp pill hover."
+      },
+      {
+        "name": "escrever",
+        "value": "clip-path inset reveal, 0.9s",
+        "purpose": "Handwritten slot entry writes left to right."
+      },
+      {
+        "name": "carimbar",
+        "value": "scale 1.6 to 1 with blur, 0.45s after 0.55s",
+        "purpose": "Stamp thud when the slot is filled."
+      },
+      {
+        "name": "aparecer",
+        "value": "opacity fade, 0.4s after 0.6s",
+        "purpose": "Confirm link appears after the stamp."
+      },
+      {
+        "name": "disclosure",
+        "value": "rotate 45deg, 0.3s",
+        "purpose": "FAQ plus icon on open."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "durations 0.01ms, delays 0",
+        "purpose": "All animation and transitions collapse under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1100px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "WhatsApp Booking Pill",
+      "kind": "button",
+      "refersTo": "button-whatsapp",
+      "description": "The primary action on the cover and back cover; the only yellow and the only shadow.",
+      "html": "<a class=\"ds-botao-zap\" href=\"#\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.22 8.23Z\"/></svg><span>Agendar pelo WhatsApp</span></a>",
+      "css": ".ds-botao-zap{display:inline-flex;align-items:center;gap:0.7rem;min-height:3.5rem;padding:0.9rem 1.6rem 0.9rem 1.3rem;border-radius:999px;background:var(--ipe,#f2c230);color:var(--tinta,#14233d);font-family:'Atkinson Hyperlegible Next Variable','Atkinson Hyperlegible Next',system-ui,sans-serif;font-weight:700;font-size:1.12rem;text-decoration:none;box-shadow:0 6px 18px -6px rgb(6 20 48 / 0.55);transition:transform 0.25s cubic-bezier(0.16,1,0.3,1),box-shadow 0.25s cubic-bezier(0.16,1,0.3,1),background-color 0.2s}.ds-botao-zap:hover{background:#ffd34d;transform:translateY(-2px);box-shadow:0 10px 24px -8px rgb(6 20 48 / 0.6)}.ds-botao-zap:active{transform:translateY(0)}.ds-botao-zap:focus-visible{outline:3px solid #e06a8f;outline-offset:3px}"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Sticky spine-blue bar with flower mark, section links and the compact yellow pill.",
+      "html": "<header class=\"ds-topo\"><a class=\"ds-topo-marca\" href=\"#\"><svg width=\"30\" height=\"30\" viewBox=\"-32 -32 64 64\" aria-hidden=\"true\"><g fill=\"#f2c230\"><path d=\"M0 -4 C -9 -10, -10 -24, 0 -29 C 10 -24, 9 -10, 0 -4 Z\"/><path transform=\"rotate(72)\" d=\"M0 -4 C -9 -10, -10 -24, 0 -29 C 10 -24, 9 -10, 0 -4 Z\"/><path transform=\"rotate(144)\" d=\"M0 -4 C -9 -10, -10 -24, 0 -29 C 10 -24, 9 -10, 0 -4 Z\"/><path transform=\"rotate(216)\" d=\"M0 -4 C -9 -10, -10 -24, 0 -29 C 10 -24, 9 -10, 0 -4 Z\"/><path transform=\"rotate(288)\" d=\"M0 -4 C -9 -10, -10 -24, 0 -29 C 10 -24, 9 -10, 0 -4 Z\"/></g><circle r=\"5.5\" fill=\"#b87a14\"/></svg><span>Ipê Odontologia</span></a><nav><a href=\"#\">Tratamentos</a><a href=\"#\">Crianças</a><a href=\"#\">Equipe</a><a href=\"#\">Convênios</a></nav><a class=\"ds-topo-zap\" href=\"#\">Agendar</a></header>",
+      "css": ".ds-topo{display:flex;align-items:center;gap:2rem;padding:0.7rem 2rem;background:#12386a;color:#fff;font-family:'Atkinson Hyperlegible Next Variable',system-ui,sans-serif}.ds-topo-marca{display:flex;align-items:center;gap:0.6rem;font-family:'Bricolage Grotesque Variable','Bricolage Grotesque',sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:-0.01em;color:#fff;text-decoration:none}.ds-topo nav{display:flex;gap:1.5rem;margin-left:auto;font-size:0.98rem}.ds-topo nav a{color:rgb(255 255 255 / 0.86);text-decoration:none;padding:0.3rem 0;border-bottom:2px solid transparent}.ds-topo nav a:hover{color:#fff;border-color:#f2c230}.ds-topo a:focus-visible{outline:3px solid #e06a8f;outline-offset:3px;border-radius:4px}.ds-topo-zap{padding:0.5rem 1rem;border-radius:999px;background:#f2c230;color:#14233d;font-weight:700;text-decoration:none;white-space:nowrap}.ds-topo-zap:hover{background:#ffd34d}"
+    },
+    {
+      "name": "Option Card",
+      "kind": "chip",
+      "refersTo": "option-card",
+      "description": "Time-of-day radio choice inside the próximo retorno slot.",
+      "html": "<div class=\"ds-opcoes\"><label class=\"ds-opcao\"><input type=\"radio\" name=\"ds-p\" checked><span class=\"ds-opcao-rotulo\">De manhã</span><span class=\"ds-opcao-detalhe\">8h às 12h</span></label><label class=\"ds-opcao\"><input type=\"radio\" name=\"ds-p\"><span class=\"ds-opcao-rotulo\">À tarde</span><span class=\"ds-opcao-detalhe\">13h às 19h</span></label></div>",
+      "css": ".ds-opcoes{display:grid;grid-template-columns:repeat(2,1fr);gap:0.6rem;font-family:'Atkinson Hyperlegible Next Variable',system-ui,sans-serif;color:#14233d}.ds-opcao{position:relative;display:grid;gap:0.1rem;padding:0.7rem 0.85rem;border:1.5px solid rgb(20 35 61 / 0.25);border-radius:8px;background:#fff;cursor:pointer;transition:border-color 0.2s,background-color 0.2s}.ds-opcao:hover{border-color:#1f5fa8}.ds-opcao input{position:absolute;opacity:0;pointer-events:none}.ds-opcao:has(input:checked){border-color:#1f5fa8;background:#eaf1fb;box-shadow:inset 0 0 0 1px #1f5fa8}.ds-opcao:has(input:focus-visible){outline:3px solid #e06a8f;outline-offset:2px}.ds-opcao-rotulo{font-weight:700}.ds-opcao-detalhe{font-size:0.88rem;color:#3d4c66}"
+    },
+    {
+      "name": "Preference Slot",
+      "kind": "custom",
+      "refersTo": "link-confirm",
+      "description": "Dashed empty slot with a ruled line that is filled by hand, stamped, and offers the green confirm link.",
+      "html": "<fieldset class=\"ds-retorno\"><legend>Próximo retorno</legend><div class=\"ds-retorno-linha\"><span class=\"ds-retorno-label\">Preferência</span><span class=\"ds-retorno-escrito\">De manhã, 8h às 12h</span></div><a class=\"ds-retorno-enviar\" href=\"#\">Enviar esta preferência pelo WhatsApp</a></fieldset>",
+      "css": ".ds-retorno{margin:0;padding:1.25rem 1.4rem 1.4rem;max-width:36rem;border:2px dashed rgb(31 95 168 / 0.45);border-radius:10px;background:rgb(255 255 255 / 0.55);font-family:'Atkinson Hyperlegible Next Variable',system-ui,sans-serif;color:#14233d}.ds-retorno legend{padding:0 0.5rem;margin-left:-0.5rem;font-family:'Bricolage Grotesque Variable',sans-serif;font-weight:700;font-size:1.12rem}.ds-retorno-linha{display:flex;align-items:flex-end;gap:0.9rem;min-height:3.4rem;padding-bottom:0.3rem;border-bottom:1px solid rgb(20 35 61 / 0.35)}.ds-retorno-label{font-size:0.82rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#3d4c66;padding-bottom:0.3rem}.ds-retorno-escrito{font-family:'Kalam',cursive;color:#1b3f8f;font-size:1.4rem;line-height:1.3;animation:ds-escrever 0.9s cubic-bezier(0.16,1,0.3,1) both}.ds-retorno-enviar{display:inline-flex;align-items:center;min-height:2.75rem;margin-top:1.4rem;color:#1f6b44;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:0.2em}.ds-retorno-enviar:hover{color:#164f32;text-decoration-color:#f2c230}.ds-retorno-enviar:focus-visible{outline:3px solid #e06a8f;outline-offset:3px;border-radius:4px}@keyframes ds-escrever{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@media (prefers-reduced-motion:reduce){.ds-retorno-escrito{animation:none}}"
+    },
+    {
+      "name": "Rubber Stamp",
+      "kind": "custom",
+      "refersTo": "plan-cell",
+      "description": "Rotated SVG double-ring stamp with curved uppercase text, multiplied onto paper.",
+      "html": "<svg class=\"ds-stamp\" width=\"112\" height=\"112\" viewBox=\"0 0 120 120\" aria-hidden=\"true\"><defs><path id=\"ds-t\" d=\"M 18 60 A 42 42 0 0 1 102 60\"/><path id=\"ds-b\" d=\"M 14 60 A 46 46 0 0 0 106 60\"/></defs><circle cx=\"60\" cy=\"60\" r=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"60\" r=\"35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text class=\"ds-stamp-ring\"><textPath href=\"#ds-t\" startOffset=\"50%\" text-anchor=\"middle\">CONVÊNIO</textPath></text><text class=\"ds-stamp-ring ds-stamp-small\"><textPath href=\"#ds-b\" startOffset=\"50%\" text-anchor=\"middle\">IPÊ ODONTOLOGIA · MÉIER</textPath></text><text x=\"60\" y=\"65\" text-anchor=\"middle\" class=\"ds-stamp-mid\">ACEITO</text></svg>",
+      "css": ".ds-stamp{color:#2f8a5b;rotate:-11deg;mix-blend-mode:multiply;opacity:0.9}.ds-stamp-ring{font-family:'Atkinson Hyperlegible Next Variable',sans-serif;font-weight:800;font-size:11px;letter-spacing:0.12em;fill:currentColor}.ds-stamp-small{font-size:7.5px;letter-spacing:0.14em}.ds-stamp-mid{font-family:'Bricolage Grotesque Variable',sans-serif;font-weight:800;font-size:13px;letter-spacing:0.02em;fill:currentColor}"
+    },
+    {
+      "name": "Ruled Field",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Printed uppercase label beside a handwritten value on a navy hairline.",
+      "html": "<dl class=\"ds-campos\"><div class=\"ds-campo\"><dt>Endereço</dt><dd>Rua Silva Rabelo, 210, Méier</dd></div><div class=\"ds-campo\"><dt>Telefone</dt><dd>(21) 2000-0000</dd></div></dl>",
+      "css": ".ds-campos{display:grid;margin:0;max-width:36rem;background:#f4f7f2;font-family:'Atkinson Hyperlegible Next Variable',system-ui,sans-serif;color:#14233d}.ds-campo{display:grid;grid-template-columns:7.5rem 1fr;align-items:end;gap:1rem;min-height:3.375rem;padding-bottom:0.25rem;border-bottom:1px solid rgb(20 35 61 / 0.28)}.ds-campo dt{font-size:0.82rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#3d4c66;padding-bottom:0.25rem}.ds-campo dd{margin:0;font-family:'Kalam',cursive;color:#1b3f8f;font-size:1.28rem;line-height:1.3}"
+    },
+    {
+      "name": "Page Head",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Booklet page title left, intro right, closed by a 2px ink rule.",
+      "html": "<div class=\"ds-cabeca\"><h2>Registro de tratamentos</h2><p>O que fazemos aqui, para quem é e quanto tempo leva.</p></div>",
+      "css": ".ds-cabeca{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem 3rem;align-items:end;padding-bottom:1rem;border-bottom:2px solid #14233d;background:#f4f7f2;color:#14233d}.ds-cabeca h2{margin:0;font-family:'Bricolage Grotesque Variable',sans-serif;font-weight:800;font-size:clamp(2rem,4.2vw,3.4rem);line-height:1;letter-spacing:-0.03em;text-wrap:balance}.ds-cabeca p{margin:0;max-width:44ch;justify-self:end;font-family:'Atkinson Hyperlegible Next Variable',system-ui,sans-serif;font-size:1.1rem;color:#3d4c66}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Family Caderneta",
+    "overview": "The site is the family's dental health booklet, the kind of caderneta de saúde a Brazilian parent already keeps in a drawer. A saturated blue cover owns whole regions of the page; inside, pale green-grey paper carries printed field labels, hairline ruled rows, values entered by hand in ballpoint blue, and round rubber stamps pressed at an angle. Every section is a booklet page the visitor already knows how to read: an identification page, a treatment record table, a growth curve, a staff page with signatures, a stamped table of accepted plans.\n\nDensity is calm and form-like. Content sits in rigid row bands that draw their own rules rather than floating in cards. Absence is drawn as deliberately as presence: an empty slot is a dashed box or a blank underline waiting to be filled, and filling it (choosing a time of day) writes the entry by hand and stamps it. Depth is flat paper; the only lift in the system belongs to the WhatsApp action.\n\nThe world rejects the category default of a stock smiling photo beside a tagline over a row of service cards. Notebook ruling appears only where handwriting sits on it, never as wallpaper under content.",
+    "keyCharacteristics": [
+      "Blue cover regions (top bar, opening cover, plans page, back cover) alternating with pale paper pages.",
+      "Printed labels in uppercase tracked sans; entered values in Kalam handwriting in ballpoint blue.",
+      "SVG rubber stamps: double ring, curved uppercase text, rotated, multiplied onto the paper.",
+      "Hairline ruled rows and 2px page-head rules instead of cards and shadows.",
+      "Empty slots drawn as dashed boxes or blank underlines.",
+      "Ipê yellow reserved for the booking action and the clinic's flower mark."
+    ],
+    "rules": [
+      {
+        "name": "The Cover Owns Regions Rule",
+        "body": "Cover blue appears as whole bands (top bar, cover, plans page, back cover), not as buttons, badges or tinted cards.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ipê Is The Action Rule",
+        "body": "Yellow belongs to booking and to the clinic mark. If a yellow element is not the flower and does not lead to WhatsApp, it is a hover or selection trace, nothing more.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pink Ring Rule",
+        "body": "Bright pink (rosa) marks keyboard focus and the caret only; the children's page speaks in the deeper rosa-tinta.",
+        "section": "colors"
+      },
+      {
+        "name": "The Filled Field Rule",
+        "body": "Kalam writes only values entered into the booklet: field contents, who/how-long cells, signatures, the chosen preference, the note to children. Labels, headings and actions are never handwritten.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Label Rule",
+        "body": "Uppercase tracked labels name a field, a column or a form. They sit beside or above the value they label, never above a headline as decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The Row Band Rule",
+        "body": "Forms, tables and lists draw their own hairline rules (navy ink at 0.22 alpha, 1px). Group content with rules, not with boxes.",
+        "section": "layout"
+      },
+      {
+        "name": "The Ruling Under Handwriting Rule",
+        "body": "Notebook ruling (a repeating line every row unit) appears only beneath handwriting that sits on it, as in the children's note. Never as a background texture under printed content.",
+        "section": "layout"
+      },
+      {
+        "name": "The One Lift Rule",
+        "body": "Only the booking action floats. Everything else is ink on paper.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Dashed Absence Rule",
+        "body": "An empty slot is a 2px dashed box (cover blue at 0.45 on paper, white at 0.55 on blue): the unfilled preference, the missing 3x4 photo, the \"your plan is not listed\" cell. Blanks are designed, not hidden.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** give cover blue whole regions and put content pages on booklet paper (#f4f7f2).",
+      "**Do** separate rows with 1px navy hairlines at 0.22 alpha and close each page head with a 2px rule in the page's ink.",
+      "**Do** write entered values in Kalam ballpoint blue and keep labels in uppercase tracked Atkinson 700.",
+      "**Do** mark acceptance and confirmation with a rotated green SVG stamp multiplied onto the paper.",
+      "**Do** draw empty slots as 2px dashed boxes or blank underlines, at the same care as filled ones.",
+      "**Do** keep pages on the row unit (2.25rem): page padding is three rows, field rows are one and a half.",
+      "**Do** honour reduced motion: the handwriting reveal, stamp thud and lift collapse to instant."
+    ],
+    "donts": [
+      "**Don't** lay notebook ruling under printed content; ruling belongs only under handwriting.",
+      "**Don't** wrap content in shadowed cards; the WhatsApp pill is the only element with a shadow.",
+      "**Don't** use ipê yellow for anything other than booking, the flower mark, selection and hover traces.",
+      "**Don't** use bright pink outside focus outlines and the caret.",
+      "**Don't** handwrite headings, labels or buttons.",
+      "**Don't** place an uppercase label above a headline as an eyebrow; labels name fields and columns.",
+      "**Don't** set stamps level or draw them as raster images; they are rotated SVG rings in currentColor."
+    ]
+  }
+}

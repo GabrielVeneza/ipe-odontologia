@@ -4,7 +4,6 @@
   --capa-funda: #12386a;
   --papel: #f4f7f2;
   --papel-2: #e9f0ea;
-  --pauta: rgb(31 95 168 / 0.13);
   --tinta: #14233d;
   --tinta-2: #3d4c66;
   --caneta: #1b3f8f;
@@ -15,7 +14,6 @@
   --verde-escuro: #1f6b44;
   --ipe: #f2c230;
   --ipe-core: #b87a14;
-  --zap: #1e8f4e;
 
   --row: 2.25rem;
   --gutter: clamp(1.25rem, 4vw, 4rem);
@@ -527,7 +525,6 @@ svg {
 
 /* Crianças: página rosa com a curva de crescimento */
 .pagina--rosa {
-  --pauta: rgb(168 54 96 / 0.12);
   background:
     var(--rosa-papel);
 }
@@ -678,7 +675,6 @@ svg {
 
 /* Convênios: página azul, cada plano com o seu carimbo */
 .pagina--azul {
-  --pauta: rgb(255 255 255 / 0.08);
   color: #fff;
   background:
     var(--capa-escura);
